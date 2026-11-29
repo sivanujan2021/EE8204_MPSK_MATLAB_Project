@@ -1,0 +1,5 @@
+Scheme,M,BitsPerSymbol,Approx_EbN0_dB_for_BER_1e-3
+BPSK,2,1,6.79
+QPSK,4,2,6.79
+8-PSK,8,3,10.01
+16-PSK,16,4,14.35

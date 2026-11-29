@@ -1,0 +1,5 @@
+results/*
+!results/.gitkeep
+*.asv
+slprj/
+*.autosave
